@@ -1,4 +1,4 @@
-cff-version: 1.1.0
+cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 authors:
 - family-names: Guo
@@ -7,9 +7,20 @@ authors:
 - family-names: Couto
   given-names: Luis D.
 title: "CPG-SPMT: An Open-source Implementation of the Control-oriented Parameter-Grouped Single Particle Model with Thermal Effects"
-version: "v1.0.0"
-doi: 10.5281/zenodo.16921607
-date-released: 2025-08-21
+version: "v1.1.0"
+date-released: 2026-12-29
+type: software
+abstract: >-
+  CPG-SPMT is a Python implementation of a control-oriented, parameter-grouped
+  single particle model for lithium-ion cells. It predicts terminal voltage
+  from current and measured cell temperature. Version 1.1.0 uses 14 parameters
+  jointly estimated with BOLT for an A123 18650 LFP cell. The release includes
+  parameter bounds, calibration summaries, experimental data and a replay
+  script for DST, US06 and FUDS at eight ambient temperatures from −10 to 50 °C.
+  All 24 conditions were used for fitting. The mean of the per-condition
+  voltage RMSE values is 34.121 mV across 166,992 one-second samples.
+  This is an in-sample measure of fit. The BOLT method is described in
+  Guo et al., Applied Energy 422 (2026), 128307, doi:10.1016/j.apenergy.2026.128307.
 url: "https://github.com/FrankSuperG/CPG-SPMT"
 license: "Apache-2.0"
 keywords:
@@ -17,6 +28,8 @@ keywords:
   - electrochemical model
   - single particle model
   - thermal modeling
+  - BOLT
+  - parameter estimation
 references:
   - type: article
     authors:
