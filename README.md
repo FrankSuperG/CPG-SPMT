@@ -10,6 +10,7 @@
 <div align="center" style="line-height: 1.5;">
   <a href="#"><img alt="Python" src="https://img.shields.io/badge/Python-3.x-blue.svg"/></a>
   <a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/License-Apache%202.0-blue.svg"/></a>
+  <a href="https://doi.org/10.5281/zenodo.25759231"><img alt="Zenodo DOI for CPG-SPMT v1.1.0" src="https://zenodo.org/badge/DOI/10.5281/zenodo.25759231.svg"/></a>
   <a href="#"><img alt="Status" src="https://img.shields.io/badge/Status-BOLT_calibrated-brightgreen.svg"/></a>
   <a href="#"><img alt="Author" src="https://img.shields.io/badge/Author-Feng_Guo-orange.svg"/></a>
   <a href="#"><img alt="Citation Required" src="https://img.shields.io/badge/Citation-Required-red.svg"/></a>
